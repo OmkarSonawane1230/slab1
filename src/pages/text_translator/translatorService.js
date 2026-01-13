@@ -5,8 +5,8 @@ export const translateText = async (text, targetLang) => {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "x-rapidapi-key": import.meta.env.VITE_RAPID_API_KEY,
-        "x-rapidapi-host": import.meta.env.VITE_RAPID_API_HOST,
+        "x-rapidapi-key": "7a5588e559msh0d8c86e564231cbp1c4f60jsn71bc07db933f",
+        "x-rapidapi-host": "google-translator9.p.rapidapi.com",
       },
       body: JSON.stringify({
         q: text,
